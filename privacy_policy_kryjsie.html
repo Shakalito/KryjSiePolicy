@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - KryjSie</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.6;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #d35400;
+            /* Safety Orange nuance */
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #e67e22;
+            /* Lighter Orange */
+            margin-top: 25px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #2c3e50;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .developer-info {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 15px;
+            background-color: #fcece3;
+            /* Very light orange bg */
+            border-radius: 8px;
+            color: #d35400;
+            font-weight: 600;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #2c3e50;
+        }
+
+        .contact-email {
+            color: #d35400;
+            font-weight: bold;
+        }
+
+        .disclaimer {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-top: 50px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="developer-info">
+        <p>App: "KryjSie", Developer: Jakub Strzępek</p>
+    </div>
+
+    <div id="content-container">
+
+        <!-- POLISH -->
+        <div class="section" lang="pl" id="pl-section">
+            <h1>Polityka Prywatności "KryjSie"</h1>
+            <p><strong>Ostatnia aktualizacja:</strong> Styczeń 2026</p>
+
+            <h2>1. Wstęp</h2>
+            <p>
+                Aplikacja "KryjSie" („my”, „nasze” lub „nas”), opracowana przez Jakuba Strzępka na potrzeby przedmiotu
+                „Projektowanie Urządzeń Mobilnych” na Uniwersytecie Rzeszowskim, ma na celu zwiększenie Twojego
+                bezpieczeństwa. Szanujemy Twoją prywatność i jesteśmy zobowiązani do jej ochrony.
+            </p>
+            <p>
+                <strong>Kluczowa informacja:</strong> "KryjSie" NIE gromadzi, nie przechowuje ani nie przesyła żadnych
+                danych osobowych na zewnętrzne serwery. Wszystkie dane, w tym informacje o Twoim zdrowiu czy numerach
+                telefonu bliskich, pozostają wyłącznie na Twoim urządzeniu.
+            </p>
+
+            <h2>2. Gromadzenie i Wykorzystanie Danych</h2>
+            <p>
+                NIE gromadzimy, nie przechowujemy ani nie przesyłamy żadnych danych osobowych na zewnętrzne serwery ani
+                do stron trzecich. Wszystkie dane operacyjne (Twoje dane medyczne, kontakty alarmowe) są przechowywane
+                lokalnie na Twoim urządzeniu (przy użyciu bezpiecznego magazynu danych Androida - DataStore/Room) i
+                chronione biometrią, jeśli taką opcję wybierzesz.
+            </p>
+
+            <h2>3. Wykorzystanie Uprawnień</h2>
+            <p>Aby działać poprawnie i spełniać swoją funkcję ratunkową, aplikacja wymaga określonych uprawnień:</p>
+
+            <h3>3.1 Lokalizacja (ACCESS_FINE_LOCATION / COARSE_LOCATION)</h3>
+            <ul>
+                <li><strong>Cel:</strong> Wyświetlenie Twojej pozycji na mapie względem najbliższych schronów oraz
+                    nawigacja do nich.</li>
+                <li><strong>Przetwarzanie danych:</strong> Dane lokalizacji są przetwarzane w czasie rzeczywistym na
+                    urządzeniu. Nie są one zapisywane w historii ani przesyłane na nasze serwery.</li>
+            </ul>
+
+            <h3>3.2 Latarka (CAMERA)</h3>
+            <ul>
+                <li><strong>Cel:</strong> Umożliwienie użycia diody LED aparatu jako latarki lub do nadawania sygnału
+                    SOS.</li>
+                <li><strong>Przetwarzanie danych:</strong> Aplikacja nie robi zdjęć ani nie nagrywa wideo. Dostęp do
+                    kamery jest czysto techniczny w celu sterowania diodą.</li>
+            </ul>
+
+            <h3>3.3 Biometria (USE_BIOMETRIC)</h3>
+            <ul>
+                <li><strong>Cel:</strong> Zabezpieczenie dostępu do ekranu "Moje dane" (np. grupa krwi, alergie).</li>
+                <li><strong>Przetwarzanie danych:</strong> Uwierzytelnianie odbywa się systemowo. Aplikacja otrzymuje
+                    tylko informację "Tak/Nie" (potwierdzono tożsamość lub nie). Nie mamy dostępu do wzoru Twojego
+                    odcisku palca.</li>
+            </ul>
+
+            <h3>3.4 Internet (INTERNET)</h3>
+            <ul>
+                <li><strong>Cel:</strong> Pobieranie map (Huawei Map Kit / Google Maps) oraz wyświetlanie materiałów
+                    edukacyjnych (zewnętrzne linki do PDF).</li>
+            </ul>
+
+            <h2>4. Usługi Zewnętrzne</h2>
+            <p>
+                W celu wyświetlania map, aplikacja korzysta z zestawów SDK dostarczanych przez Huawei (HMS Map Kit) lub
+                Google (w zależności od dostępności na urządzeniu). Dostawcy ci mogą zbierać podstawowe dane techniczne
+                i anonimowe dane lokalizacyjne zgodnie z ich własnymi politykami prywatności, aby dostarczać kafelki
+                mapy.
+            </p>
+
+            <h2>5. Twoje Prawa i Kontrola</h2>
+            <p>
+                Ponieważ dane są przechowywane lokalnie:
+            </p>
+            <ul>
+                <li>Masz pełny wgląd w swoje dane poprzez ekran "Moje dane".</li>
+                <li>Możesz je w każdej chwili edytować lub usunąć.</li>
+                <li>Odinstalowanie aplikacji lub wyczyszczenie jej danych w ustawieniach systemu trwale usuwa wszystkie
+                    wprowadzone informacje.</li>
+            </ul>
+
+            <h2>6. Kontakt</h2>
+            <p>
+                Jeśli masz jakiekolwiek pytania dotyczące niniejszej Polityki Prywatności, skontaktuj się z deweloperem
+                mailowo: js131516@stud.ur.edu.pl
+            </p>
+        </div>
+
+        <!-- ENGLISH -->
+        <div class="section" lang="en" id="en-section">
+            <h1>Privacy Policy "KryjSie"</h1>
+            <p><strong>Last updated:</strong> January 2026</p>
+
+            <h2>1. Introduction</h2>
+            <p>
+                "KryjSie" ("we," "our," or "us"), developed by Jakub Strzępek for the "Mobile Device Design" course at
+                the University of Rzeszów, is designed to enhance your safety. We respect your privacy and are committed
+                to protecting it.
+            </p>
+            <p>
+                <strong>Key Information:</strong> "KryjSie" does NOT collect, store, or transmit any personal data to
+                external servers. All data, including your health information or emergency contacts, remains strictly on
+                your device.
+            </p>
+
+            <h2>2. Data Collection and Use</h2>
+            <p>
+                We do NOT collect or transmit any personal data. All operational data (your medical data, emergency
+                contacts) is stored locally on your device (using Android's secure storage - DataStore/Room) and
+                protected by biometrics if you choose so.
+            </p>
+
+            <h2>3. Permissions Usage</h2>
+            <p>To function correctly as a safety app, the following permissions are required:</p>
+
+            <h3>3.1 Location (ACCESS_FINE_LOCATION / COARSE_LOCATION)</h3>
+            <ul>
+                <li><strong>Purpose:</strong> To display your position on the map relative to the nearest shelters and
+                    enable navigation.</li>
+                <li><strong>Data Handling:</strong> Location data is processed in real-time on the device. It is not
+                    logged or sent to our servers.</li>
+            </ul>
+
+            <h3>3.2 Flashlight (CAMERA)</h3>
+            <ul>
+                <li><strong>Purpose:</strong> To allow using the camera's LED as a flashlight or for SOS signaling.</li>
+                <li><strong>Data Handling:</strong> The app does not take photos or record video. Camera access is
+                    purely technical to control the light.</li>
+            </ul>
+
+            <h3>3.3 Biometrics (USE_BIOMETRIC)</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Securing access to the "My Data" screen (e.g., blood type, allergies).
+                </li>
+                <li><strong>Data Handling:</strong> Authentication is handled by the system. The app only receives a
+                    "Yes/No" signal. We do not access your fingerprint data.</li>
+            </ul>
+
+            <h3>3.4 Internet (INTERNET)</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Downloading maps (Huawei Map Kit / Google Maps) and displaying educational
+                    materials (external PDF links).</li>
+            </ul>
+
+            <h2>4. Third-Party Services</h2>
+            <p>
+                To display maps, the app uses SDKs provided by Huawei (HMS Map Kit) or Google (depending on device
+                availability). These providers may collect basic technical data and anonymous location data according to
+                their own privacy policies to serve map tiles.
+            </p>
+
+            <h2>5. Your Rights and Control</h2>
+            <p>
+                Since data is stored locally:
+            </p>
+            <ul>
+                <li>You have full access to your data via the "My Data" screen.</li>
+                <li>You can edit or delete it at any time.</li>
+                <li>Uninstalling the app or clearing its data in system settings permanently deletes all stored
+                    information.</li>
+            </ul>
+
+            <h2>6. Contact</h2>
+            <p>
+                If you have any questions about this Privacy Policy, please contact the developer via email: js131516@stud.ur.edu.pl
+            </p>
+        </div>
+
+    </div>
+
+    <div class="disclaimer">
+        <p>&copy; 2026 Jakub Strzępek KryjSie.</p>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const userLang = (navigator.language || 'en').toLowerCase();
+            const container = document.getElementById('content-container');
+            const en = document.getElementById('en-section');
+            const pl = document.getElementById('pl-section');
+
+            if (userLang.startsWith('pl')) {
+                container.prepend(pl);
+                container.append(en);
+            } else {
+                container.prepend(en);
+                container.append(pl);
+            }
+        });
+    </script>
+</body>
+
+</html>
